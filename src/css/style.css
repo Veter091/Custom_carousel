@@ -1,0 +1,161 @@
+@font-face {
+  font-family: "Popins";
+  src: url('/src/assets/font/Poppins-Medium\ \(1\).woff') format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+    --color-white: #FFFFFF;
+    --color-grey: #EFEFEF;
+    --color-grey-alternate: #EDEDED;
+    --color-blue: #22D1EE;
+    --color-purple-blue-deep: #3D5AF1;
+
+    --border: 1px solid #FFFFFF;
+    --border-radius: 30px;
+
+    --font-family: "Popins";
+    --font-weight: 700;
+
+    --transition: 0.5s;
+}
+
+body {
+    background: radial-gradient(circle at top, var(--color-blue), var(--color-purple-blue-deep));
+    font-family: var(--font-family);
+    font-weight: var(--font-weight);
+    color: var(--color-white);
+}
+
+.container {
+    margin-top: 30px;
+}
+
+.carousel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel-title {
+    width: 320px;
+    font-size: 32px;
+    text-transform: uppercase;
+    line-height: 100%;
+    letter-spacing: 10%;
+    margin-bottom: 30px;
+}
+
+.carousel-body {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 960px;
+    height: 500px;
+    position: relative;
+    background-color: var(--color-white);
+    border: var(--border);
+    border-radius: var(--border-radius);
+}
+
+.carousel-wrapper {
+    overflow: hidden;
+    width:  80%;
+    margin: 0 auto;
+}
+
+.carousel-slide {
+    display: flex;
+    transition: transform 0.7s ease;
+}
+
+.carousel-item {
+    flex: 0 0 calc(100% / 3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    transition: flex 0.7s ease;
+}
+
+
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 26px;
+    height: 50px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+}
+
+.carousel-button.left {
+    left: 15px;
+    background: url('/src/assets/img/Arrow_left.svg') no-repeat center;
+    background-color: var(--color-grey);
+}
+
+.carousel-button.right {
+    right: 15px;
+    background: url('/src/assets/img/Arrow_right.svg') no-repeat center;
+    background-color: var(--color-grey);
+}
+
+.carousel-button:hover {
+    background-color: var(--color-purple-blue-deep);
+}
+
+.carousel-indicator {
+    position: absolute;
+    display: flex;
+    bottom: 75px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-left: -20px;
+    gap: 5px;
+}
+
+
+.carousel-indicator li {
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-grey-alternate);
+    border-radius: 50%;
+    list-style: none;
+    transition: background-color 0.7s ease;
+}
+
+.carousel-indicator .active {
+    width: 20px;
+    border-radius: 10px;
+    background-color: var(--color-purple-blue-deep);
+}
+
+.carousel-button-down {
+    width: 305px;
+    height: 56px;
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-sizing: border-box;
+    border: none;
+    border-radius: var(--border-radius);
+    background: linear-gradient(to left, var(--color-blue), var(--color-purple-blue-deep));
+    font-size: 20px;
+    font-weight: var(--font-weight);
+    color: var(--color-white);
+}
+
+.carousel-footer {
+    margin-top: 30px;
+}
+
+
+
+
